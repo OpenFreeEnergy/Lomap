@@ -14,7 +14,7 @@ license = "MIT"
 license-files = [ "LICENSE.txt" ]
 maintainers = [ { name = "The Open Free Energy developers", email = "openfreeenergy@omsf.io" } ]
 authors = [ { name = "Gaetano Calabro and David Mobley" } ]
-requires-python = ">=3.11"
+requires-python = ">=3.11,<3.15"
 classifiers = [
   "Development Status :: 5 - Production/Stable",
   "Environment :: Console",
@@ -37,13 +37,14 @@ dependencies = [
   "matplotlib",
   "networkx",
   "numpy",
-  "rdkit",
+  "rdkit>=2024", # matching rdkit pin on conda-forge
 ]
 optional-dependencies.credits = [ "duecredit" ]
 optional-dependencies.graphviz = [ "pygraphviz" ]
 optional-dependencies.test = [
   "codecov",
   "pytest",
+  "pytest-xdist",
 ]
 urls = { Homepage = "https://github.com/OpenFreeEnergy/Lomap" }
 scripts.lomap = "lomap.dbmol:startup"
