@@ -37,7 +37,7 @@ dependencies = [
   "matplotlib",
   "networkx",
   "numpy",
-  "rdkit>=2024",  # matching rdkit pin on conda-forge
+  "rdkit>=2024", # matching rdkit pin on conda-forge
 ]
 optional-dependencies.credits = [ "duecredit" ]
 optional-dependencies.graphviz = [ "pygraphviz" ]
